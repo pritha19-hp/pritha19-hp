@@ -21,6 +21,6 @@ Linkedin link :- https://www.linkedin.com/in/pritha-kundu-819654319
 #💻 Github Repo's :-
 1) https://github.com/pritha19-hp/TaskBuddy
 2) https://github.com/pritha19-hp/MyShop
-3)
+3) https://github.com/pritha19-hp/blog-platform
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
