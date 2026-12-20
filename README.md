@@ -27,5 +27,6 @@ Linkedin link :- https://www.linkedin.com/in/pritha-kundu-819654319
 6) https://github.com/pritha19-hp/Kids_Calculator
 7) https://github.com/pritha19-hp/Sakthi-Dental-Clinic
 8) https://github.com/pritha19-hp/Personal-Portfolio-Figma
+9) https://github.com/pritha19-hp/Favourite-IPL-team-Fan-page
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
