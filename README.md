@@ -22,5 +22,6 @@ Linkedin link :- https://www.linkedin.com/in/pritha-kundu-819654319
 1) https://github.com/pritha19-hp/TaskBuddy
 2) https://github.com/pritha19-hp/MyShop
 3) https://github.com/pritha19-hp/blog-platform
+4) https://github.com/pritha19-hp/PharmaLocate-MERN
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
