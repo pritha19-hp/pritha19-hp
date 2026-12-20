@@ -19,8 +19,8 @@ Linkedin link :- https://www.linkedin.com/in/pritha-kundu-819654319
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=pritha19-hp&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 #💻 Github Repo's :-
-1)
-2)
+1) https://github.com/pritha19-hp/TaskBuddy
+2) 
 3)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
