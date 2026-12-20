@@ -24,5 +24,6 @@ Linkedin link :- https://www.linkedin.com/in/pritha-kundu-819654319
 3) https://github.com/pritha19-hp/blog-platform
 4) https://github.com/pritha19-hp/PharmaLocate-MERN
 5) https://github.com/pritha19-hp/Portfolio
+6) https://github.com/pritha19-hp/Kids_Calculator
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
