@@ -28,5 +28,6 @@ Linkedin link :- https://www.linkedin.com/in/pritha-kundu-819654319
 7) https://github.com/pritha19-hp/Sakthi-Dental-Clinic
 8) https://github.com/pritha19-hp/Personal-Portfolio-Figma
 9) https://github.com/pritha19-hp/Favourite-IPL-team-Fan-page
+10) https://github.com/pritha19-hp/WhatsApp-UI-Replica-Figma
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
